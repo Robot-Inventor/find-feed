@@ -1,52 +1,52 @@
 {
-    "name": "find-feed",
-    "version": "1.4.10",
-    "description": "Find the URL of the feed of the specified web page.",
-    "type": "module",
-    "main": "./dist/index.js",
-    "files": [
-        "./dist/"
-    ],
-    "publishConfig": {
-        "provenance": true
-    },
-    "scripts": {
-        "build": "tsc",
-        "typedoc": "typedoc --plugin typedoc-plugin-markdown --cleanOutputDir --excludePrivate --includeVersion --readme none ./src/index.ts",
-        "version": "npm run build && git add .",
-        "lint": "oxlint ./src",
-        "format": "prettier --write ./src/",
-        "format:check": "prettier --check ./src/",
-        "ci:version": "changeset version && npm run typedoc && git add .",
-        "ci:publish": "npm run build && changeset publish"
-    },
-    "repository": {
-        "type": "git",
-        "url": "git+https://github.com/Robot-Inventor/find-feed.git"
-    },
-    "keywords": [
-        "rss",
-        "feed"
-    ],
-    "author": "Robot-Inventor",
-    "license": "MIT",
-    "bugs": {
-        "url": "https://github.com/Robot-Inventor/find-feed/issues"
-    },
-    "homepage": "https://github.com/Robot-Inventor/find-feed#readme",
-    "devDependencies": {
-        "@changesets/changelog-github": "^2.0.1",
-        "@changesets/cli": "^3.1.0",
-        "@robot-inventor/oxlint-config": "^2.2.1",
-        "@robot-inventor/tsconfig-base": "^7.2.0",
-        "@typescript/native": "npm:typescript@^7.0.2",
-        "oxlint": "^1.95.0",
-        "prettier": "^3.10.2",
-        "typedoc": "^0.28.20",
-        "typedoc-plugin-markdown": "^4.14.1",
-        "typescript": "npm:@typescript/typescript6@^6.0.2"
-    },
-    "dependencies": {
-        "linkedom": "^0.18.15"
-    }
+  "name": "find-feed",
+  "version": "1.4.10",
+  "description": "Find the URL of the feed of the specified web page.",
+  "keywords": [
+    "feed",
+    "rss"
+  ],
+  "homepage": "https://github.com/Robot-Inventor/find-feed#readme",
+  "bugs": {
+    "url": "https://github.com/Robot-Inventor/find-feed/issues"
+  },
+  "license": "MIT",
+  "author": "Robot-Inventor",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Robot-Inventor/find-feed.git"
+  },
+  "files": [
+    "./dist/"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "publishConfig": {
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsc",
+    "typedoc": "typedoc --plugin typedoc-plugin-markdown --cleanOutputDir --excludePrivate --includeVersion --readme none ./src/index.ts",
+    "version": "bun run build && git add .",
+    "lint": "oxlint src",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "ci:version": "changeset version && bun run typedoc && git add .",
+    "ci:publish": "bun run build && changeset publish"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.15"
+  },
+  "devDependencies": {
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.1.0",
+    "@robot-inventor/oxlint-config": "^2.2.1",
+    "@robot-inventor/tsconfig-base": "^7.2.0",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.95.0",
+    "typedoc": "^0.28.20",
+    "typedoc-plugin-markdown": "^4.14.1",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  }
 }
