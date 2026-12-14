@@ -44,7 +44,7 @@
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "knip": "^6.56.0",
     "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "tsrs": "^7.1.0-rc.4",
     "typedoc": "^0.28.20",
     "typedoc-plugin-markdown": "^4.14.1"
