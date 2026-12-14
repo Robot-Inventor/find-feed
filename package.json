@@ -25,10 +25,10 @@
     "provenance": true
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsrs",
     "typedoc": "typedoc --plugin typedoc-plugin-markdown --cleanOutputDir --excludePrivate --includeVersion --readme none ./src/index.ts",
     "version": "bun run build && git add .",
-    "lint": "oxlint --type-check src",
+    "lint": "knip && oxlint --type-check src",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "ci:version": "changeset version && bun run typedoc && git add .",
@@ -42,8 +42,10 @@
     "@changesets/cli": "^3.1.0",
     "@robot-inventor/oxlint-config": "^2.2.1",
     "@robot-inventor/tsconfig-base": "^7.2.0",
+    "knip": "^6.56.0",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
+    "tsrs": "^7.1.0-rc.4",
     "typedoc": "^0.28.20",
     "typedoc-plugin-markdown": "^4.14.1"
   }
